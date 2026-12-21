@@ -1,0 +1,8 @@
+# PDF 文件仅保留在本地，不推送到 GitHub
+*.pdf
+*.PDF
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
