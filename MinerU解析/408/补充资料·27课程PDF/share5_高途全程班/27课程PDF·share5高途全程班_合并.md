@@ -16603,6 +16603,12 @@ $\bullet$ 心态
 
 ---
 
+<!-- 分块 51: p856-856 -->
+
+![](images/p51_4619789b958b386be28c53f1ef7aa665ad11164b6f4c76c57d00cdadea039f7b.jpg)
+
+---
+
 <!-- 分块 52: p857-885 -->
 
 ## 408计算机 【数据结构精讲】
@@ -32217,6 +32223,403 @@ D. 二进制文件不能跨平台使用，文本文件可以跨平台使用
 
 ---
 
+<!-- 分块 75: p1671-1679 -->
+
+# 《C 语言》模块测试试卷
+
+## 一、单选题（共25题，每题2分，共50分）
+
+1. 以下关于 C 语言标识符的说法，正确的是( )。
+A. 标识符可以包含空格
+B. 标识符必须以字母或下划线开头
+C. 标识符区分大小写，“sum” 和 "Sum" 代表同一变量
+D. 关键字可以作为标识符使用
+
+2. 若有定义 int a = 10;，则表达式 a += a -= a \* a 的值是( )。
+A. -180    B. -100    C. 0    D. 10
+
+3. 以下选项中，不属于 C 语言基本数据类型的是( )。
+A. int    B. float    C. string    D. char
+
+4. 若有定义 int x = 3, y = 4;，则表达式 x > y ? x++ : y++ 的值是( )。
+A. 3    B. 4    C. 5    D. 6
+
+5. 以下循环语句中，循环体执行次数为 5 次的是( )。
+A. for (int i=0; i<5; i++)    B. for (int i=1; i<=5; i++)
+C. for (int i=5; i>0; i--)    D. 以上都是
+
+6. 关于数组的说法，错误的是( )。
+A. 数组名代表数组的首地址
+B. 数组在定义时必须指定大小
+C. 数组元素的下标从 0 开始
+D. 可以通过指针访问数组元素
+
+7. 若有定义 int a[5] = {1, 2, 3};，则 a[3] 的值是( )。
+A. 0    B. 3    C. 随机值    D. 编译错误
+
+8. 以下函数定义中，正确的是( )。
+A. int fun (int a, b) { return a + b; }    B. int fun (int a, int b) { return a + b }
+C. int fun (int a, int b) { return a + b; }    D. fun (int a, int b) { return a + b; }
+
+9. 关于函数参数传递，以下说法正确的是( )。
+A. 实参和形参占用相同的内存单元
+B. 函数调用时，实参的值会复制给形参
+C. 函数无法修改实参的值
+D. 只有指针才能实现参数的双向传递
+
+10. 若有定义 int \*p, a = 5; p = &a;, 则以下表达式中与 a 的值相等的是( )。
+A. &p    B. \*p    C. &a    D. p
+
+11. 关于指针和数组的关系，以下说法正确的是( )。
+A. 数组名是一个常量指针    B. 指针不能指向数组元素
+C. 指针和数组在任何情况下都可以互换使用 D. 数组指针就是指针数组
+
+12. 以下关于字符串的说法，错误的是( )。
+A. 字符串以 '\0' 作为结束标志
+B. 可以使用 strcmp 函数比较两个字符串
+C. 字符串常量存储在栈区
+D. 可以使用 strcpy 函数复制字符串
+
+13. 若有定义 char str[] = "hello";，则 sizeof(str) 的值是( )。
+A. 5    B. 6    C. 不确定    D. 编译错误
+
+14. 关于动态内存分配，以下说法正确的是( )。
+A. malloc 函数分配的内存会自动初始化
+B. free 函数可以释放任意变量的内存
+C. 使用完动态分配的内存后必须释放，否则会导致内存泄漏
+D. calloc 函数只分配内存，不进行初始化
+
+15. 以下关于结构体的说法，正确的是( )。
+A. 结构体成员必须是相同的数据类型
+B. 结构体变量定义后，其所有成员会被自动初始化
+C. 结构体的大小一定等于所有成员大小的总和
+D. 可以通过结构体指针访问结构体成员
+
+16. 若有定义:
+
+struct Student {
+    char name[20];
+    int age;
+}
+
+} stu;
+
+则以下访问方式正确的是( )。
+A. stu->name    B. Student.age    C. stu.age    D. &stu.name
+
+17. 关于共用体的说法，正确的是( )。
+A. 共用体的所有成员占用不同的内存空间
+B. 共用体变量的大小等于所有成员大小之和
+C. 可以同时访问共用体的多个成员
+D. 共用体成员的访问方式与结构体相同
+
+18. 以下关于枚举类型的说法，错误的是( )。
+A. 枚举常量是整数
+B. 枚举变量可以直接赋值为任意整数
+C. 枚举类型可以提高代码的可读性
+D. 未指定值的枚举常量，其值为前一个常量值加 1
+
+19. 若要以只读方式打开一个文本文件，正确的打开方式是( )。
+A. "w"    B. "r"    C. "a"    D. "rb"
+
+20. 以下函数中，不能用于写入文本文件的是( )。
+A. fputc ()    B. fputs ()    C. fwrite ()    D. fprintf ()
+
+21. 关于文件指针的说法，正确的是()。
+
+A. 文件指针是指向文件内容的指针
+B. 一个文件只能被一个文件指针指向
+C. 文件指针在文件操作完成后应关闭
+D. fopen 函数失败时返回 NULL
+
+22. 以下关于 feof 函数的说法，正确的是( )。
+A. 当文件指针到达文件末尾时，feof 返回 0
+B. feof 函数用于检测文件操作是否出错
+C. 在读取文件前应先用 feof 判断是否到达文件末尾
+D. 读取到 EOF 时，feof 不一定返回真
+
+23. 关于宏定义的说法，错误的是( )。
+A. 宏定义只是简单的文本替换
+B. 宏定义可以带参数
+C. 宏定义在编译阶段进行处理
+D. 宏名一般用大写字母表示
+
+24. 以下预处理命令中，用于条件编译的是( )。
+A. #include    B. #define    C. #ifdef    D. #pragma
+
+25. 关于 C 程序的内存分区，以下说法错误的是( )。
+A. 全局变量存储在静态区
+B. 函数内部定义的变量存储在栈区
+C. 动态分配的内存存储在堆区
+D. 字符串常量存储在栈区
+
+## 二、填空题（共10题，每题2分，共20分）
+
+1. C 语言程序的执行从\_\_\_\_函数开始。
+
+2. 若有定义 int a = 5, b = 3;，则表达式(a > b) ? a : b 的值是 \_\_\_\_。
+
+3. 循环语句 for(;;) 是一个 \_\_\_\_ 循环。
+
+4. 数组在内存中占据\_\_\_\_的存储单元。
+
+5. 函数调用时，如果实参是数组名，则传递的是数组的\_\_\_\_。
+
+6. 若有定义 int a[5] = {1, 2, 3, 4, 5}, \*p = a;，则\*(p + 3)的值是\_\_\_\_。
+
+7. 字符串 "abc" 的长度是\_\_\_\_。
+
+8. 释放由 malloc 函数分配的内存应使用\_\_\_\_函数。
+
+9. 结构体变量成员的访问运算符是\_\_\_\_，结构体指针成员的访问运算符是\_\_\_\_。
+
+10. 打开文件时使用 fopen 函数，关闭文件时应使用 \_\_\_\_ 函数。
+
+## 三、程序设计题（共3题，每题10分，共30分）
+
+1. 编写一个 C 程序，实现单链表的逆置功能。
+
+2. 编写一个 C 程序，实现冒泡排序。
+
+3. 定义一个学生结构体，包含学号（char id [10]）、姓名（char name [20]）、年龄（int age）和三门课程成绩（float scores [3]）。编写 C 程序实现以下功能：
+
+(1)从键盘输入3名学生的信息。
+
+(2)计算每个学生的平均分。
+
+(3)将所有学生信息（包括平均分）写入到文本文件 "students.txt" 中从文件中读取学生信息并输出到屏幕。
+
+## C 语言测试试卷-答案
+
+一、单选题
+1-5: BACBD 6-10: BACBB 11-15: ACBCD
+16-20: CDBBC 21-25: DDCCD
+
+## 二、填空题
+
+1. main 2.5 3. 无限（或死循环）
+4. 连续 5. 首地址 6.4
+7.3 8. free 9..(点运算符)和->(箭头运算符)
+10. fclose
+
+## 三、程序设计题
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+typedef struct Node {
+    int data;
+    struct Node* next;
+} Node;
+
+Node* createNode(int data) {
+    Node* newNode = (Node*)malloc(sizeof(Node));
+    if (newNode == NULL) {
+    printf("内存分配失败\n");
+    exit(1);
+    }
+    newNode->data = data;
+    newNode->next = NULL;
+    return newNode;
+}
+
+void append(Node** head, int data) {
+    Node* newNode = createNode(data);
+    if (*head == NULL) {
+    *head = newNode;
+    return;
+    }
+    Node* current = *head;
+    while (current->next != NULL) {
+    current = current->next;
+    }
+    current->next = newNode;
+}
+
+void reverse(Node** head) {
+    Node* prev = NULL;
+    Node* current = *head;
+```
+
+```c
+#include <stdio.h>
+void bubbleSort(int arr[], int n) {
+```
+
+```c
+Node* next = NULL;
+while (current != NULL) {
+    next = current->next;
+    current->next = prev;
+    prev = current;
+    current = next;
+}
+*head = prev;
+}
+
+void printList(Node* head) {
+    Node* current = head;
+    while (current != NULL) {
+    printf("%d ", current->data);
+    current = current->next;
+    }
+    printf("\n");
+}
+
+void freeList(Node* head) {
+    Node* temp;
+    while (head != NULL) {
+    temp = head;
+    head = head->next;
+    free(temp);
+    }
+}
+
+int main() {
+    Node* head = NULL;
+    append(&head, 1);
+    append(&head, 2);
+    append(&head, 3);
+    append(&head, 4);
+    append(&head, 5);
+    printf("原链表：");
+    printList(head);
+    reverse(&head);
+
+    printf("逆置后：");
+    printList(head);
+    freeList(head);
+    return 0;
+}
+```
+
+```c
+int i, j;
+int swapped;
+for (i = 0; i < n - 1; i++) {
+    swapped = 0;
+    for (j = 0; j < n - i - 1; j++) {
+    if (arr[j] > arr[j + 1]) {
+    int temp = arr[j];
+    arr[j] = arr[j + 1];
+    arr[j + 1] = temp;
+    swapped = 1;
+    }
+    }
+    if (swapped == 0) {
+    break;
+    }
+    }
+}
+
+void printArray(int arr[], int size) {
+    int i;
+    for (i = 0; i < size; i++) {
+    printf("%d ", arr[i]);
+    }
+    printf("\n");
+}
+
+int main() {
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    printf("排序前的数组：");
+    printArray(arr, n);
+    bubbleSort(arr, n);
+    printf("排序后的数组：");
+    printArray(arr, n);
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <string.h>
+struct Student {
+    char id[10]; // 学号
+    char name[20]; // 姓名
+    int age; // 年龄
+    float scores[3]; // 三门课程成绩
+    float average; // 平均分
+};
+```
+
+```c
+int main() {
+    struct Student students[3]; // 存储 3 名学生信息
+    int i, j;
+    // (1) 从键盘输入 3 名学生的信息
+    printf("请输入 3 名学生的信息（学号 姓名 年龄 三门课程成绩）：\n");
+    for (i = 0; i < 3; i++) {
+    printf("第%d 名学生：", i + 1);
+    scanf("%s %s %d %f %f %f",
+    students[i].id,
+    students[i].name,
+    &students[i].age,
+    &students[i].scores[0],
+    &students[i].scores[1],
+    &students[i].scores[2]);
+    // (2) 计算每个学生的平均分
+    students[i].average = (students[i].scores[0] + students[i].scores[1] + students[i].scores[2]) / 3.0;
+    }
+    // (3) 将所有学生信息写入到文本文件 "students.txt"
+    FILE *fp = fopen("students.txt", "w");
+    if (fp == NULL) {
+    printf("无法打开文件进行写入！\n");
+    return 1;
+    }
+    for (i = 0; i < 3; i++) {
+    fprintf(fp, "%s %s %d %.1f %.1f %.1f %.2f\n",
+    students[i].id,
+    students[i].name,
+    students[i].age,
+    students[i].scores[0],
+    students[i].scores[1],
+    students[i].scores[2],
+    students[i].average);
+    }
+    fclose(fp);
+    printf("\n 学生信息已成功写入文件 students.txt\n");
+    // (4) 从文件中读取学生信息并输出到屏幕
+    printf("\n 从文件中读取的学生信息如下：\n");
+    fp = fopen("students.txt", "r");
+    if (fp == NULL) {
+    printf("无法打开文件进行读取！\n");
+    return 1;
+    }
+    // 打印表头
+```
+
+```txt
+printf("%-10s %-20s %-5s %-8s %-8s %-8s %-8s\n",
+    "学号", "姓名", "年龄", "成绩 1", "成绩 2", "成绩 3", "平均分");
+// 读取并显示文件内容
+struct Student temp;
+while (fscanf(fp, "%s %s %d %f %f %f %f",
+    temp.id,
+    temp.name,
+    &temp.age,
+    &temp.scores[0],
+    &temp.scores[1],
+    &temp.scores[2],
+    &temp.average) == 7) {
+    printf("%-10s %-20s %-5d %.1f    %.1f    %.1f    %.2f\n",
+    temp.id,
+    temp.name,
+    temp.age,
+    temp.scores[0],
+    temp.scores[1],
+    temp.scores[2],
+    temp.average);
+}
+fclose(fp);
+
+return 0;
+```
+
+---
+
 <!-- 分块 76: p1680-1710 -->
 
 ## 408计算机 Sunny老师 【C语言程序设计】
@@ -33872,6 +34275,24 @@ int main() {
 2.857143
 35
 ```
+
+---
+
+<!-- 分块 78: p1757-1757 -->
+
+![](images/p78_d26d2eb02039d6cb0a9e554ac60fc09a6af4b219af42afe240dc34201601cbdb.jpg)
+
+---
+
+<!-- 分块 79: p1758-1758 -->
+
+![](images/p79_124336390fb56052791fc5a3d49f52b331930bf6c3c2f7ed704db9f39d875489.jpg)
+
+---
+
+<!-- 分块 80: p1759-1759 -->
+
+![](images/p80_4619789b958b386be28c53f1ef7aa665ad11164b6f4c76c57d00cdadea039f7b.jpg)
 
 ---
 
